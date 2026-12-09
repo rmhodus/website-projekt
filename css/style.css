@@ -2097,6 +2097,11 @@ p {
     display: none;
   }
 
+  /* Unsichtbare Menü-Checkbox auf dem Desktop aus der Tab-Reihenfolge nehmen */
+  .nav-toggle {
+    display: none;
+  }
+
   .site-nav {
     display: block;
     padding-block: 0.5rem 0.35rem;

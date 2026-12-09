@@ -7,11 +7,11 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
 
   <!-- Dark Mode ohne JavaScript: Checkbox steht VOR .site-wrapper -->
   <input type="checkbox" id="darkmode-toggle" class="visually-hidden">
   <div class="site-wrapper">
-    <a class="skip-link" href="#main">Zum Inhalt springen</a>
 
     <header class="site-header">
       <div class="container header-inner">
@@ -44,7 +44,7 @@
             <h1 id="seiten-titel">Was unsere Gäste erleben</h1>
             <p class="lead">Ehrliche Eindrücke zu Ruhe, Service und Programmen – auch dort, wo wir noch besser werden können.</p>
           </div>
-          <div class="score" aria-labelledby="score-titel">
+          <div class="score" role="group" aria-labelledby="score-titel">
             <p id="score-titel" class="score__label">Durchschnitt aus 8 Bewertungen</p>
             <p class="score__value">4,6 <span>von 5</span></p>
             <p class="rating" aria-hidden="true">★★★★★</p>
