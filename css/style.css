@@ -14,12 +14,12 @@
    8.  Seiteneinstiege: geteiltes Titelbild und kompakter Einstieg
    9.  Startseite: Schritte, Konzept, Preiskarte, Bildbühne, Kennzahlen, Zitat
    10. Karten, Raster, Listen
-   11. Suiten-Zeilen (Daten & Matrix, Teil 1)
+   11. Suiten-Zeilen
    12. Kapitel im Zickzack (Philosophie)
    13. Bento-Raster (Wellness, Umgebung)
    14. Programm-Auswahl und Filter ohne JavaScript
    15. Editorial-Bänder (Hotel)
-   16. Tabellen, Kennzahlen, SWOT (Daten & Matrix, Teil 2)
+   16. Tabellen und Kennzahlen
    17. Bewertungen als Pinnwand (Rezensionen)
    18. FAQ, Hinweise
    19. Formular
@@ -29,7 +29,6 @@
    23. Animationen (nur ohne „Bewegung reduzieren“)
    24. Barrierefreiheit und Druck
    ========================================================================== */
-
 
 /* 1. DESIGN-VARIABLEN ------------------------------------------------------
    Alle Farben stehen nur hier. Der Dark Mode überschreibt nur diese Variablen.
@@ -120,7 +119,6 @@
   --color-input-bg: #1a1714;
   --shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
 }
-
 
 /* 2. RESET UND BASIS -------------------------------------------------------- */
 *,
@@ -223,7 +221,6 @@ address {
   color: var(--cream);
 }
 
-
 /* 3. TYPOGRAFIE UND KLEINE TEXTBAUSTEINE ------------------------------------ */
 h1,
 h2,
@@ -323,7 +320,6 @@ p {
   margin-inline: auto;
 }
 
-
 /* 4. LAYOUT-HILFEN ---------------------------------------------------------- */
 .container {
   width: min(100% - 2.5rem, 75rem);
@@ -386,7 +382,6 @@ p {
 .split-head > p {
   color: var(--color-muted);
 }
-
 
 /* 5. HEADER UND NAVIGATION -------------------------------------------------- */
 /* Mobil: [Dark Mode] [Logo] [Menü]. Ab 1024 px: Logo oben zentriert, Navigation darunter. */
@@ -529,7 +524,6 @@ p {
   margin-top: var(--space-xs);
 }
 
-
 /* 6. BUTTONS UND TEXTLINKS -------------------------------------------------- */
 .btn {
   display: inline-flex;
@@ -630,7 +624,6 @@ p {
   color: var(--color-accent-text);
 }
 
-
 /* 7. RUNDBOGEN-BILDER (LEITMOTIV) ------------------------------------------- */
 /* Bilder mit Rundbogen oben erinnern an Alpen-Fenster und Bergprofile.
    Die Form entsteht nur über border-radius, das Bild selbst bleibt rechteckig. */
@@ -640,28 +633,6 @@ p {
   object-fit: cover;
   border-radius: var(--arch);
   background: var(--color-border); /* Fläche, solange das Bild lädt */
-}
-
-/* Fläche statt Foto (Wald-Suite): gleiche Form, Kennzahl in Serifenschrift */
-.arch--visual {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 0.25rem;
-  font-size: 0.8rem;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--color-on-dark);
-  background: var(--color-dark);
-}
-
-.arch__figure {
-  font-family: var(--font-heading);
-  font-size: clamp(2.6rem, 5vw, 4rem);
-  letter-spacing: 0;
-  text-transform: none;
-  color: var(--color-accent-on-dark);
 }
 
 /* Normale Bilder: weiche Ecken */
@@ -678,7 +649,6 @@ p {
   aspect-ratio: 2 / 1;
   margin-bottom: var(--space-l);
 }
-
 
 /* 8. SEITENEINSTIEGE -------------------------------------------------------- */
 /* Startseite: geteiltes Titelbild. Mobil Text über Bild, ab 1024 px nebeneinander. */
@@ -762,7 +732,6 @@ p {
   gap: var(--space-m);
   align-items: center;
 }
-
 
 /* 9. STARTSEITE -------------------------------------------------------------- */
 /* Drei Schritte: Nummer im Kreis aus einem CSS-Zähler */
@@ -926,36 +895,6 @@ p {
   margin-bottom: 0;
 }
 
-/* Kennzahlen der Umgebung */
-.landmarks {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
-  gap: var(--space-m);
-  margin: 0 0 var(--space-m);
-  padding: 0;
-  list-style: none;
-}
-
-.landmark {
-  padding: var(--space-m);
-  background: var(--color-surface);
-  border-radius: var(--radius-l);
-}
-
-.landmark__value {
-  margin-bottom: var(--space-xs);
-  padding-bottom: var(--space-xs);
-  font-family: var(--font-heading);
-  font-size: clamp(2rem, 3vw + 1rem, 2.8rem);
-  line-height: 1.1;
-  color: var(--color-accent-text);
-  border-bottom: 1px solid var(--color-border);
-}
-
-.landmark > :last-child {
-  margin-bottom: 0;
-}
-
 /* Gästestimme */
 .testimonial {
   text-align: center;
@@ -973,35 +912,7 @@ p {
   font-weight: 600;
 }
 
-
 /* 10. KARTEN, RASTER, LISTEN ------------------------------------------------ */
-/* auto-fit + minmax: Spaltenzahl passt sich automatisch an die Breite an */
-.card-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
-  gap: var(--space-m);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.card-grid--2 {
-  grid-template-columns: 1fr;
-}
-
-.card {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  padding: var(--space-m);
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-l);
-}
-
-.card > :last-child {
-  margin-bottom: 0;
-}
 
 /* Liste mit Häkchen aus CSS-Rahmen (kein Icon-Font) */
 .check-list {
@@ -1027,7 +938,6 @@ p {
   border-width: 0 2px 2px 0;
   transform: rotate(45deg);
 }
-
 
 /* 11. SUITEN-ZEILEN ----------------------------------------------------------- */
 /* Jede Suite als große Zeile: Bogenbild + Text. Ab Tablet wechselt die Seite. */
@@ -1060,68 +970,6 @@ p {
   margin: 0 0 var(--space-m);
 }
 
-
-/* 11b. SUITEN-KARTEN UND KATEGORIE-FILTER (Highlight 1, nur CSS) ------------- */
-/* Prinzip: Radio-Buttons (#f-alle, #f-wald, #f-panorama) liegen VOR dem Kartenraster
-   im selben Container .suite-filter. :has() prüft, welcher Radio-Button gewählt ist,
-   und blendet alle Karten mit anderer data-kategorie aus.
-   Grenze: Ältere Browser ohne :has() zeigen einfach alle Suiten (nichts geht verloren). */
-.suite-filter .programs {
-  margin-bottom: var(--space-m);
-}
-
-.suite-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: var(--space-m);
-  margin: 0;
-  padding: 0;
-}
-
-.suite-card {
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-l);
-}
-
-.suite-card__media {
-  aspect-ratio: 3 / 2;
-  overflow: hidden;
-  background: var(--color-tint);
-}
-
-.suite-card__media img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.suite-card__body {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  gap: 0.5rem;
-  padding: var(--space-m);
-}
-
-.suite-card__body > :last-child {
-  margin-bottom: 0;
-}
-
-/* Preis und Button rutschen an den Kartenboden: alle Karten wirken gleich hoch */
-.suite-card .price {
-  margin-top: auto;
-}
-
-.suite-filter:has(#f-wald:checked) .suite-card:not([data-kategorie="wald"]),
-.suite-filter:has(#f-panorama:checked) .suite-card:not([data-kategorie="panorama"]) {
-  display: none;
-}
-
-
 /* 12. KAPITEL IM ZICKZACK (Philosophie) ------------------------------------- */
 /* Große, kursive Kapitelnummer aus einem CSS-Zähler, wechselnde Seiten ab Tablet */
 .chapters {
@@ -1152,7 +1000,6 @@ p {
   max-width: 36rem;
   margin-top: var(--space-xs);
 }
-
 
 /* 13. BENTO-RASTER (Wellness, Umgebung) ------------------------------------- */
 /* Mobil eine Spalte, Tablet zwei, Desktop 12 Spalten mit wechselnden Spannweiten.
@@ -1224,7 +1071,6 @@ p {
   margin: 0;
 }
 
-
 /* 14. PROGRAMM-AUSWAHL UND FILTER OHNE JAVASCRIPT --------------------------- */
 /* Prinzip: unsichtbare Radio-Buttons + sichtbare Labels (Pillen).
    „#p-detox:checked ~ #panel-detox“ zeigt das passende Panel.
@@ -1285,7 +1131,6 @@ p {
   display: block;
 }
 
-
 /* 15. EDITORIAL-BÄNDER (Hotel) ---------------------------------------------- */
 /* Mobil: Bild über Text. Ab 1024 px: Bild über 8 von 12 Spalten, Textkarte überlappt. */
 .band {
@@ -1307,8 +1152,7 @@ p {
   margin-bottom: 0;
 }
 
-
-/* 16. TABELLEN, KENNZAHLEN, SWOT -------------------------------------------- */
+/* 16. TABELLEN UND KENNZAHLEN ------------------------------------------------ */
 /* Scroll-Container: Auf schmalen Bildschirmen scrollt nur die Tabelle.
    tabindex="0" im HTML macht ihn per Tastatur scrollbar. */
 .table-scroll {
@@ -1324,10 +1168,6 @@ p {
   min-width: 40rem;
   border-collapse: collapse;
   font-size: 0.95rem;
-}
-
-.data-table--small {
-  min-width: 22rem;
 }
 
 .data-table caption {
@@ -1367,18 +1207,6 @@ p {
   border-top: 2px solid var(--color-heading);
 }
 
-/* Zahlen rechtsbündig mit gleich breiten Ziffern */
-.data-table .num {
-  text-align: right;
-  white-space: nowrap;
-  font-variant-numeric: tabular-nums;
-}
-
-.table-pair {
-  display: grid;
-  gap: var(--space-m);
-}
-
 /* Kennzahlenleiste: Zahl optisch über der Beschriftung (order) */
 .kpi-list {
   display: grid;
@@ -1408,157 +1236,6 @@ p {
   font-size: 1.7rem;
   color: var(--color-heading);
 }
-
-/* Inhaltsverzeichnis in zwei Spalten */
-.toc {
-  margin: var(--space-s) 0 0;
-  padding-left: 1.25rem;
-  columns: 2 14rem;
-}
-
-.toc li {
-  padding-block: 0.2rem;
-}
-
-.swot {
-  display: grid;
-  gap: var(--space-s);
-}
-
-
-/* 16b. SPLIT-SCREEN (Layout C: Business Case und Philosophie) ---------------- */
-/* Editorial-Aufbau: links eine dunkle Spalte mit Kennzahlen (bleibt beim Scrollen
-   stehen), rechts nummerierte Argumente. Mobil stehen beide Spalten untereinander. */
-.split-screen {
-  display: grid;
-  gap: var(--space-m);
-}
-
-/* Grid-Kinder dürfen schmaler werden als ihr längstes Wort (sonst Überlauf bei 320 px) */
-.split-screen > * {
-  min-width: 0;
-}
-
-.split-screen__aside {
-  padding: var(--space-m);
-  color: var(--color-on-dark);
-  background: var(--color-dark);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-l);
-}
-
-.split-screen__aside h2,
-.split-screen__aside h3 {
-  color: var(--color-on-dark);
-  hyphens: manual;   /* „Detox“ soll nicht mitten im Wort getrennt werden */
-}
-
-.split-screen__aside .eyebrow {
-  color: var(--color-accent-on-dark);
-  overflow-wrap: anywhere;
-}
-
-/* Zitat in der Persona-Karte: kleiner als das große Statement auf der Startseite */
-.card .statement {
-  margin-top: auto;
-  font-size: 1.35rem;
-}
-
-.split-screen__aside > :last-child {
-  margin-bottom: 0;
-}
-
-/* Kennzahlen-Stapel: große Zahl über der Beschriftung (order, wie bei .kpi-list) */
-.stat-stack {
-  margin: var(--space-m) 0 0;
-}
-
-.stat-stack div {
-  display: flex;
-  flex-direction: column;
-  padding-block: var(--space-s);
-  border-top: 1px solid var(--color-accent-on-dark);
-}
-
-.stat-stack dd {
-  order: -1;
-  margin: 0;
-  font-family: var(--font-heading);
-  font-size: 2rem;
-  line-height: 1.1;
-  color: var(--color-on-dark);
-}
-
-.stat-stack dt {
-  font-size: 0.95rem;
-  color: var(--color-on-dark);
-}
-
-/* Nummerierte Argumente: Nummer kommt aus einem CSS-Zähler, nicht aus dem HTML */
-.arguments {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  counter-reset: argument;
-}
-
-.argument {
-  display: grid;
-  grid-template-columns: 3rem 1fr;
-  gap: 0 var(--space-s);
-  padding-block: var(--space-s);
-  border-top: 1px solid var(--color-border);
-  counter-increment: argument;
-}
-
-.argument::before {
-  content: counter(argument, decimal-leading-zero);
-  grid-row: 1 / span 2;
-  font-family: var(--font-heading);
-  font-size: 1.5rem;
-  color: var(--color-accent-text);
-}
-
-.argument h3 {
-  margin-bottom: 0.25rem;
-  font-size: 1.35rem;
-}
-
-.argument p {
-  grid-column: 2;
-  margin-bottom: 0;
-}
-
-/* Balkenvergleich (Provision): reine CSS-Breite, die Zahl steht zusätzlich als Text */
-.share-bar {
-  margin: 0 0 var(--space-s);
-}
-
-.share-bar__label {
-  display: flex;
-  justify-content: space-between;
-  gap: var(--space-s);
-  margin-bottom: 0.25rem;
-  font-size: 0.95rem;
-}
-
-.share-bar__track {
-  height: 0.9rem;
-  overflow: hidden;
-  background: var(--color-tint);
-  border: 1px solid var(--color-heading);
-  border-radius: var(--radius-pill);
-}
-
-.share-bar__fill {
-  display: block;
-  height: 100%;
-  background: var(--color-heading);
-}
-
-.share-bar__fill--25 { width: 25%; }
-.share-bar__fill--60 { width: 60%; }
-
 
 /* 17. BEWERTUNGEN ALS PINNWAND (Rezensionen) -------------------------------- */
 .score {
@@ -1666,11 +1343,9 @@ p {
    :has() prüft, ob im Container .reviews ein bestimmter Radio-Button ausgewählt ist. */
 .reviews:has(#f-paare:checked) .review:not([data-kategorie="paare"]),
 .reviews:has(#f-business:checked) .review:not([data-kategorie="business"]),
-.reviews:has(#f-familie:checked) .review:not([data-kategorie="familie"]),
 .reviews:has(#f-retreat:checked) .review:not([data-kategorie="retreat"]) {
   display: none;
 }
-
 
 /* 18. FAQ UND HINWEISE ------------------------------------------------------ */
 .faq details {
@@ -1734,7 +1409,6 @@ p {
 .hero-grid + .container .notice {
   margin-top: var(--space-m);
 }
-
 
 /* 19. FORMULAR -------------------------------------------------------------- */
 .form-layout {
@@ -1823,23 +1497,6 @@ p {
   display: block;
 }
 
-/* Radio-Buttons und Checkboxen als gut klickbare Zeilen */
-.choice-group {
-  min-width: 0;
-  margin: 0 0 var(--space-s);
-  padding: 0;
-  border: 0;
-}
-
-.form .choice-group legend {
-  margin-bottom: 0.35rem;
-  padding: 0;
-  font-family: var(--font-body);
-  font-size: 0.95rem;
-  font-weight: 600;
-  color: var(--color-text);
-}
-
 .choice {
   display: flex;
   align-items: flex-start;
@@ -1866,16 +1523,6 @@ p {
   gap: 0.75rem;
 }
 
-/* Bestätigung ohne JavaScript: nur sichtbar, wenn die Adresse auf #anfrage-demo endet */
-.demo-result {
-  display: none;
-  margin-bottom: var(--space-m);
-}
-
-.demo-result:target {
-  display: block;
-}
-
 .side-box {
   margin-bottom: var(--space-s);
   padding: var(--space-m);
@@ -1890,7 +1537,6 @@ p {
 .side-box h2 {
   font-size: clamp(1.25rem, 1vw + 1rem, 1.6rem);
 }
-
 
 /* 20. TEXTSEITE (Impressum) ------------------------------------------------- */
 .doc {
@@ -1925,7 +1571,6 @@ p {
 .doc-section h2 {
   font-size: clamp(1.4rem, 1.5vw + 1rem, 2rem);
 }
-
 
 /* 21. ABSCHLUSS-BAND UND FOOTER --------------------------------------------- */
 /* Abschluss jeder Seite: oben gerundet, geht nahtlos in den Footer über */
@@ -2032,30 +1677,18 @@ p {
   font-weight: 600;
 }
 
-
 /* 22. RESPONSIVE ANPASSUNGEN (Mobile First: Basis = Smartphone ab 320 px) --- */
 
 /* Tablet ab 768 px */
 @media (min-width: 48em) {
-  .suite-grid,
   .split-head,
   .cta-band__grid,
-  .form-grid,
-  .swot,
-  .card-grid--2 {
+  .form-grid {
     grid-template-columns: 1fr 1fr;
-  }
-
-  .form-grid .field--full {
-    grid-column: 1 / -1;
   }
 
   .steps {
     grid-template-columns: repeat(3, 1fr);
-  }
-
-  .bento__split {
-    grid-template-columns: 1fr 1fr;
   }
 
   .bento {
@@ -2117,6 +1750,12 @@ p {
 
 /* Desktop ab 1024 px */
 @media (min-width: 64em) {
+  /* Bad-Kachel: Text und Hochformatbild erst ab Desktop nebeneinander,
+     auf Tablet ist die Kachel dafür zu schmal */
+  .bento__split {
+    grid-template-columns: 1fr 1fr;
+  }
+
   /* Header: Logo oben zentriert, Navigation in der zweiten Zeile */
   .header-inner {
     grid-template-columns: 1fr auto 1fr;
@@ -2197,36 +1836,6 @@ p {
     grid-template-columns: 7fr 5fr;
   }
 
-  .table-pair {
-    grid-template-columns: 1fr 1fr;
-    align-items: start;
-  }
-
-  /* Split-Screen: schmale Kennzahlen-Spalte + breite Argumentation */
-  .split-screen {
-    grid-template-columns: 5fr 7fr;
-    gap: var(--space-l);
-    align-items: start;
-  }
-
-  .split-screen--reverse {
-    grid-template-columns: 7fr 5fr;
-  }
-
-  .split-screen--reverse .split-screen__aside {
-    order: 2;
-  }
-
-  .split-screen__aside {
-    position: sticky;
-    top: 9rem;
-    padding: var(--space-l) var(--space-m);
-  }
-
-  .suite-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
   .form-layout {
     grid-template-columns: 8fr 4fr;
     align-items: start;
@@ -2295,7 +1904,6 @@ p {
   }
 }
 
-
 /* 23. ANIMATIONEN ----------------------------------------------------------
    Ruhig und kurz. Alle Animationen stehen in @media (prefers-reduced-motion: no-preference):
    Wer „Bewegung reduzieren“ eingestellt hat, sieht sie nicht.
@@ -2355,16 +1963,12 @@ p {
   }
 
   /* Karten und Kacheln heben sich beim Überfahren leicht an */
-  .card,
   .step,
-  .landmark,
   .review article {
     transition: transform 0.4s var(--ease-out), box-shadow 0.4s var(--ease-out);
   }
 
-  .card:hover,
   .step:hover,
-  .landmark:hover,
   .review article:hover {
     transform: translateY(-4px);
     box-shadow: var(--shadow);
@@ -2418,11 +2022,10 @@ p {
     transform: rotate(180deg);
   }
 
-  /* Menü, Programm-Panel, Bewertungen, FAQ, Demo-Bestätigung blenden ein.
+  /* Menü, Programm-Panel, Bewertungen und FAQ blenden ein.
      Die Animation startet neu, sobald ein Element von display: none sichtbar wird. */
   .nav-toggle:checked ~ .site-nav,
-  .programs__panel,
-  .demo-result:target {
+  .programs__panel {
     animation: einblenden-hoch 0.45s var(--ease-out) both;
   }
 
@@ -2431,7 +2034,6 @@ p {
     animation: einblenden 0.4s ease-out both;
   }
 }
-
 
 /* 24. BARRIEREFREIHEIT UND DRUCK -------------------------------------------- */
 @media (prefers-reduced-motion: reduce) {
@@ -2473,7 +2075,6 @@ p {
     color: #000000;
   }
 }
-
 
 /* Safari (iPhone/iPad): Datumsfeld bleibt in seiner Spalte und behält seine Höhe */
 .field {
