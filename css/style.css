@@ -995,12 +995,6 @@ p {
   color: var(--color-accent-text);
 }
 
-/* Bild im Kapiteltext (Arbeitszimmer) */
-.chapter__body .media {
-  max-width: 36rem;
-  margin-top: var(--space-xs);
-}
-
 /* 13. BENTO-RASTER (Wellness, Umgebung) ------------------------------------- */
 /* Mobil eine Spalte, Tablet zwei, Desktop 12 Spalten mit wechselnden Spannweiten.
    Kacheln wechseln zwischen Papier, Sandstein und Moos. */
@@ -1408,6 +1402,11 @@ p {
 
 .hero-grid + .container .notice {
   margin-top: var(--space-m);
+}
+
+/* Hinweis direkt unter einem Bento-Raster: gleicher Abstand wie zwischen den Kacheln */
+.bento + .notice {
+  margin-top: var(--space-s);
 }
 
 /* 19. FORMULAR -------------------------------------------------------------- */
