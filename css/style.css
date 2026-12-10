@@ -673,6 +673,12 @@ p {
   background: var(--color-border);
 }
 
+/* Breites Raumbild über einem Abschnitt (Frühstück) */
+.media--wide {
+  aspect-ratio: 2 / 1;
+  margin-bottom: var(--space-l);
+}
+
 
 /* 8. SEITENEINSTIEGE -------------------------------------------------------- */
 /* Startseite: geteiltes Titelbild. Mobil Text über Bild, ab 1024 px nebeneinander. */
@@ -1048,6 +1054,12 @@ p {
   margin-bottom: 0;
 }
 
+/* Kleine Hochformat-Vorschau im Rundbogen, z. B. das Bad im Einzelzimmer */
+.figure-portrait {
+  max-width: 14rem;
+  margin: 0 0 var(--space-m);
+}
+
 
 /* 11b. SUITEN-KARTEN UND KATEGORIE-FILTER (Highlight 1, nur CSS) ------------- */
 /* Prinzip: Radio-Buttons (#f-alle, #f-wald, #f-panorama) liegen VOR dem Kartenraster
@@ -1135,6 +1147,12 @@ p {
   color: var(--color-accent-text);
 }
 
+/* Bild im Kapiteltext (Arbeitszimmer) */
+.chapter__body .media {
+  max-width: 36rem;
+  margin-top: var(--space-xs);
+}
+
 
 /* 13. BENTO-RASTER (Wellness, Umgebung) ------------------------------------- */
 /* Mobil eine Spalte, Tablet zwei, Desktop 12 Spalten mit wechselnden Spannweiten.
@@ -1159,6 +1177,17 @@ p {
 
 .bento__item .media {
   margin-bottom: var(--space-xs);
+}
+
+/* Kachel mit Text und Hochformatbild nebeneinander (ab Tablet), z. B. das Bad der Suite */
+.bento__split {
+  display: grid;
+  gap: var(--space-m);
+  align-items: center;
+}
+
+.bento__split .arch {
+  max-width: 18rem;
 }
 
 .bento__item--accent {
@@ -2023,6 +2052,10 @@ p {
 
   .steps {
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  .bento__split {
+    grid-template-columns: 1fr 1fr;
   }
 
   .bento {
