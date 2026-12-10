@@ -62,11 +62,12 @@ Startseite
 ## Testhinweise
 
 - Über einen lokalen Server öffnen, nicht per Doppelklick.
-- Geplant: Test in aktuellen Versionen von Chrome, Firefox und Safari.
+- Getestet in aktuellen Versionen von Firefox und Safari.
 - Breiten 320, 768, 1280, 1920 px (DevTools → Device Toolbar).
 - Langsames Netz: DevTools → Network → *Slow 4G*.
 - Alles soll mit der Tastatur bedienbar sein.
-- Geplant: Prüfung mit [W3C Validator](https://validator.w3.org/) und [accessibilitychecker.org](https://www.accessibilitychecker.org/).
+- Geprüft mit dem [W3C Validator](https://validator.w3.org/) (HTML und CSS ohne Fehler).
+- Geplant: Prüfung mit [accessibilitychecker.org](https://www.accessibilitychecker.org/).
 
 
 ## Zusammenarbeit
@@ -84,5 +85,5 @@ Commit-Nachrichten und Titel von Pull Requests folgen [Conventional Commits](htt
 
 | Inhalt | Quelle | Lizenz |
 |---|---|---|
-| Fotos | KI-generiert mit Google Gemini (eigene Promts nach unserem Konzept) | Nutzung gemäß Nutzungsbedingungen von Google Gemini |
+| Fotos | KI-generiert mit Google Gemini (eigene Prompts nach unserem Konzept) | Nutzung gemäß Nutzungsbedingungen von Google Gemini |
 | Schrift | Georgia und Systemschrift des Geräts, keine Webfonts | Systemschrift, mit dem Betriebssystem mitgeliefert |
