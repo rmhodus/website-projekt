@@ -1004,6 +1004,22 @@ p {
   gap: var(--space-s);
 }
 
+/* Grid-Zellen dürfen schmaler werden als ihr längstes Wort (WCAG 1.4.10/1.4.12:
+   bei größerem Text oder Zeichenabstand läuft nichts aus dem Bildschirm) */
+.bento > *,
+.form-layout > * {
+  min-width: 0;
+}
+
+.bento__item {
+  overflow-wrap: break-word; /* lange Wörter wie „Schreibtischverspannung“ */
+}
+
+/* Lange E-Mail-Adressen dürfen umbrechen */
+a[href^="mailto:"] {
+  overflow-wrap: anywhere;
+}
+
 .bento__item {
   display: flex;
   flex-direction: column;
@@ -1051,7 +1067,7 @@ p {
 /* Öffnungszeiten als Definitionsliste */
 .schedule {
   display: grid;
-  grid-template-columns: max-content 1fr;
+  grid-template-columns: minmax(0, max-content) minmax(0, 1fr); /* bei 200 % Text umbrechen statt überlaufen */
   gap: 0.35rem 1.25rem;
   margin: 0 0 var(--space-s);
 }
@@ -1060,6 +1076,11 @@ p {
   font-weight: 600;
   color: var(--color-heading);
   font-variant-numeric: tabular-nums;
+}
+
+.schedule dt,
+.schedule dd {
+  overflow-wrap: anywhere;
 }
 
 .schedule dd {
