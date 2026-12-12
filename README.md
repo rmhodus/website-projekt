@@ -67,7 +67,7 @@ Startseite
 - Langsames Netz: DevTools → Network → *Slow 4G*.
 - Alles soll mit der Tastatur bedienbar sein.
 - Geprüft mit dem [W3C Validator](https://validator.w3.org/) (HTML und CSS ohne Fehler).
-- Barrierefreiheit nach WCAG 2.2 AA geprüft mit [accessibilitychecker.org](https://www.accessibilitychecker.org/), axe-core, Tastatur und Zoom: Anforderungen in [anforderung.md](anforderung.md), Ergebnisse in [audit.md](audit.md).
+- Geprüft mit [accessibilitychecker.org](https://www.accessibilitychecker.org/) (WCAG 2.2 AA).
 
 
 ## Zusammenarbeit
