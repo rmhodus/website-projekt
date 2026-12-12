@@ -10,12 +10,12 @@
 <body>
   <a class="skip-link" href="#main">Zum Inhalt springen</a>
 
-  <!-- Dark Mode ohne JavaScript: Checkbox steht VOR .site-wrapper -->
-  <input type="checkbox" id="darkmode-toggle" class="visually-hidden">
   <div class="site-wrapper">
 
     <header class="site-header">
       <div class="container header-inner">
+        <!-- Dark Mode ohne JavaScript: Checkbox im Header, CSS prüft sie mit :has() -->
+        <input type="checkbox" id="darkmode-toggle" class="visually-hidden">
         <label class="darkmode-label" for="darkmode-toggle"><span class="visually-hidden">Dunkles Design ein- oder ausschalten</span></label>
         <a class="brand" href="index.html">
           <span class="brand-name">FELLNESS</span>
@@ -178,7 +178,7 @@
     <footer class="site-footer">
       <div class="container">
         <div class="footer-head">
-          <p class="footer-brand">FELLNESS</p>
+          <h2 class="footer-brand">FELLNESS</h2>
           <p class="footer-claim">Stille ist der neue Luxus.</p>
         </div>
         <div class="footer-grid">

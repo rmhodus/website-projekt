@@ -54,7 +54,7 @@ Startseite
 | Farben | Nur als Variablen in :root | Einheitlich, an einer Stelle änderbar |
 | Responsive | Mobile-first, Breakpoints bei 48em (Tablet) und 64 em (Desktop) | Lesbar von 320 bis 1920 px |
 | Menü | Auf dem Handy per Checkbox und Label ein- und ausklappbar, ab 64em immer sichtbar | Ohne JavaScript |
-| Darkmode | Schalter per Checkbox und :checked, ohne Java Skript | Auswahl gilt nur auf der aktuellen Seite |
+| Darkmode | Schalter per Checkbox im Header und `:has(:checked)`, ohne JavaScript | Auswahl gilt nur auf der aktuellen Seite |
 | Formular | HTML-Validierung, sendet auf `danke.html` | Kein Backend |
 | Bilder | WebP mit `width` und `height` | Schnelles Laden |
 
@@ -67,7 +67,7 @@ Startseite
 - Langsames Netz: DevTools → Network → *Slow 4G*.
 - Alles soll mit der Tastatur bedienbar sein.
 - Geprüft mit dem [W3C Validator](https://validator.w3.org/) (HTML und CSS ohne Fehler).
-- Geplant: Prüfung mit [accessibilitychecker.org](https://www.accessibilitychecker.org/).
+- Geprüft mit [accessibilitychecker.org](https://www.accessibilitychecker.org/) (WCAG 2.2 AA).
 
 
 ## Zusammenarbeit
